@@ -2,24 +2,42 @@
 
 You can add a **dynamic Now Playing panel** in OBS:
 
-### 📁 Step 1: Find the file
-Streamerfy generates two NowPlaying files.
+---
 
-`NowPlaying.html` and `NowPlaying.txt`
+### 📁 Step 1: Find the File
 
-- HTML: A live updating HTML File with transition animations and support for paused detection.
-- TXT: A text file with just the track name & artist name in it. Example: `TRACKNAME - ARTISTNAME`
+Streamerfy generates two `NowPlaying` files:
 
-File Locations:
+- **`NowPlaying.html`** – A live updating widget with smooth transitions, blurred album art backgrounds, and pause detection.
+- **`NowPlaying.txt`** – A plain text version that contains only the track name & artist in the format: `TRACKNAME - ARTISTNAME`
+
+📂 **Location**:  
 `%APPDATA%\Streamerfy\NowPlaying`
 
-### 📺 Step 2: Add as Browser Source
-1. Open OBS
-2. Click `+` → `Browser`
-3. Set the file path as the local file
-   - Enable “Local File”
-   - Paste in the path to `NowPlaying.html`
-4. Set Width to `800` and Height to `150`
-5. Click OK
+---
 
-💡 This widget is transparent and includes smooth animations, scrolling text, and a blurred album art background!
+### 📺 Step 2: Add to OBS as a Browser Source
+
+1. Open OBS
+2. Click `➕` → `Browser`
+3. Enable ✅ **Local File**
+4. Browse and select:  
+ `NowPlaying.html`
+5. Set:
+ - Width: `800`
+ - Height: `150`
+6. Click ✅ OK
+
+💡 This widget is fully transparent, so it works great over gameplay or cam feeds!
+
+---
+
+### 🖼️ Showcase Images
+
+| Track Playing Showcase | Track Paused Example | Nothing Playing Example |
+|--------------------|-------------------------|--------------|
+| ![Track Playing Showcase](https://github.com/WTFBlaze/Streamerfy/blob/master/Images/NowPlaying_Active.png?raw=true) | ![Track Paused Example](https://github.com/WTFBlaze/Streamerfy/blob/master/Images/NowPlaying_Paused.png?raw=true) | ![Nothing Playing Example](https://github.com/WTFBlaze/Streamerfy/blob/master/Images/NowPlaying_Nothing.png?raw=true) |
+
+> 🔍 Don't see updates in OBS? Right-click the source → "Refresh browser" or toggle visibility once.
+
+---
