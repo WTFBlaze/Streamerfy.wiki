@@ -34,8 +34,8 @@ Streamerfy generates the following files:
 4. Browse to:  
    `NowPlaying.html`
 5. Set:
-   - Width: `800`
-   - Height: `150`
+   - Width: `350`
+   - Height: `100`
 6. Click ✅ OK
 
 > 💡 This widget supports transparency for overlaying on gameplay or camera feeds.
@@ -62,11 +62,8 @@ In order for the web widget to be accessible, you **must run Streamerfy as Admin
 2. Click `➕` → `Browser`
 3. Set the URL to:  
    `http://streamerfy.local:8080/nowplaying/`
-4. Set OBS:
-   - Width: `800`
-   - Height: `150`
-5. Set TLS:
-   - Width: `355`
+4. Set Width & Height:
+   - Width: `350`
    - Height: `90`
 6. Click ✅ OK
 
