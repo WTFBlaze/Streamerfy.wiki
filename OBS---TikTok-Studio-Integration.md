@@ -65,7 +65,7 @@ In order for the web widget to be accessible, you **must run Streamerfy as Admin
 4. Set OBS:
    - Width: `800`
    - Height: `150`
-5. Set TL:
+5. Set TLS:
    - Width: `355`
    - Height: `90`
 6. Click ✅ OK
