@@ -35,7 +35,7 @@ Streamerfy generates the following files:
    `NowPlaying.html`
 5. Set:
    - Width: `350`
-   - Height: `100`
+   - Height: `90`
 6. Click ✅ OK
 
 > 💡 This widget supports transparency for overlaying on gameplay or camera feeds.
