@@ -62,13 +62,13 @@ In order for the web widget to be accessible, you **must run Streamerfy as Admin
 2. Click `➕` → `Browser`
 3. Set the URL to:  
    `http://streamerfy.local:8080/nowplaying/`
-4-A. Set OBS:
+4. Set OBS:
    - Width: `800`
    - Height: `150`
-4-B. Set TL:
+5. Set TL:
    - Width: `355`
    - Height: `90`
-5. Click ✅ OK
+6. Click ✅ OK
 
 > 💡 You can add this URL to any platform that supports browser sources!
 
