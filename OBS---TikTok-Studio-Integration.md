@@ -49,14 +49,7 @@ Use this mode to enable compatibility with both **OBS** and **TikTok Live Studio
 
 ---
 
-#### ⚙️ Step 1: Run Streamerfy as Administrator
-
-In order for the web widget to be accessible, you **must run Streamerfy as Admin**. This enables the local web server.
-> _The reason it requires admin is because due to TikTok's [Top Level Domain](https://en.wikipedia.org/wiki/Top-level_domain) requirement. We can set a redirect in the system's Hosts file by pointing streamerfy.local to 127.0.0.1 so that TLS thinks this is a Valid Domain pointing to a Server. You only have to run as admin once to have the Hosts file update so every launch after that can be in user mode._
-
----
-
-#### 🌐 Step 2: Add as a Browser Source
+#### 🌐 Step 1: Add as a Browser Source
 
 1. Open **OBS** or **TikTok Live Studio**
 2. Click `➕` → `Browser`
