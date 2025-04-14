@@ -12,4 +12,4 @@ You can also toggle:
 - ✅ Auto-connect on launch
 - 🔞 Block explicit songs
 
-Next: [OBS Integration](./OBS-Integration)
+Next: [Spotify Setup](./Spotify-Setup)
