@@ -74,3 +74,5 @@ Restart Streamerfy. It will automatically:
 
 - If you don’t see the Spotify popup when restarting Streamerfy, double-check your redirect URI and client ID/secret.
 - Make sure **http://127.0.0.1:5543/callback** is in your app's settings **exactly**.
+
+Next: [OBS / TLS Integration](./OBS---TikTok-Studio-Integration)
