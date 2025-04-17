@@ -54,7 +54,7 @@ Use this mode to enable compatibility with both **OBS** and **TikTok Live Studio
 1. Open **OBS** or **TikTok Live Studio**
 2. Click `➕` → `Browser`
 3. Set the URL to:  
-   `http://streamerfy.local:8080/nowplaying/`
+   `http://streamerfy.local:8081/nowplaying/`
 4. Set Width & Height:
    - Width: `350`
    - Height: `90`
